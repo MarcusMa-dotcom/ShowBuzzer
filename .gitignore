@@ -1,0 +1,35 @@
+# Arduino IDE build output
+build/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Arduino IDE cache
+.arduino15/
+*.cache
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Serial monitor logs
+*.log
